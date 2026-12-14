@@ -1,0 +1,14 @@
+# One sample ID per line. FASTQs are inferred as:
+#   ${DATA_ROOT}/${sample}/${sample}_1.fastq.gz
+#   ${DATA_ROOT}/${sample}/${sample}_2.fastq.gz
+SRR8513024
+SRR8513050
+SRR8513086
+SRR8513098
+SRR8513107
+SRR8513242
+SRR8513395
+SRR8513411
+SRR8513462
+SRR8513532
+
